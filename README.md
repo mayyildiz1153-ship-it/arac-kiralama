@@ -2,7 +2,6 @@
 
 İstanbul'da kısa süreli araç kiralamak isteyenler için hazırlanmış, dört sayfalı ve mobil uyumlu araç kiralama sitesi. Seçilen aracın toplam ücreti rezervasyondan önce açıkça görülür. Firma ve iletişim bilgileri kurgusaldır.
 
-**Canlı site:** https://mayyildiz1153-ship-it.github.io/arac-kiralama/
 
 ## Sayfalar
 - `index.html`: tanıtım, hızlı fiyat hesaplama, öne çıkan araçlar
