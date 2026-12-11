@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rezervasyon | Rota Araç Kiralama</title>
+  <meta name="description" content="Aracını seç, tarihleri gir, toplam ücreti anında gör.">
+  <link rel="icon" href="images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="ust">
+  <div class="kap ust-ic">
+    <a class="logo" href="index.html"><img src="images/logo.svg" alt="" width="32" height="32">Rota</a>
+    <nav id="menu" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="araclar.html">Araçlar</a>
+      <a href="rezervasyon.html">Rezervasyon</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+    <button id="temaDugme" class="ikon" aria-label="Karanlık modu aç veya kapat">◐</button>
+    <button id="menuDugme" class="ikon" aria-label="Menüyü aç" aria-expanded="false">☰</button>
+  </div>
+</header>
+<main class="kap">
+<h1>Rezervasyon</h1>
+<div class="rez">
+  <form id="rezForm" novalidate>
+    <div class="alan"><label for="ad">Ad soyad</label><input id="ad" name="ad" type="text" autocomplete="name"><small class="hata" id="hata-ad" role="alert"></small></div><div class="alan"><label for="eposta">E-posta</label><input id="eposta" name="eposta" type="email" autocomplete="email"><small class="hata" id="hata-eposta" role="alert"></small></div><div class="alan"><label for="telefon">Telefon</label><input id="telefon" name="telefon" type="tel" placeholder="05XX XXX XX XX"><small class="hata" id="hata-telefon" role="alert"></small></div><div class="alan"><label for="yas">Sürücü yaşı</label><input id="yas" name="yas" type="number" min="18" max="99"><small class="hata" id="hata-yas" role="alert"></small></div>
+    <div class="alan"><label for="arac">Araç</label><select id="arac" name="arac"></select><small class="hata" id="hata-arac" role="alert"></small></div>
+    <div class="alan"><label for="alis">Alış tarihi</label><input id="alis" name="alis" type="date" ><small class="hata" id="hata-alis" role="alert"></small></div>
+    <div class="alan"><label for="teslim">Teslim tarihi</label><input id="teslim" name="teslim" type="date" ><small class="hata" id="hata-teslim" role="alert"></small></div>
+    <fieldset><legend>Ek hizmetler</legend><div id="ekler"></div></fieldset>
+    <div class="alan"><label class="onay"><input id="kosul" name="kosul" type="checkbox"> Kiralama koşullarını okudum, kabul ediyorum</label><small class="hata" id="hata-kosul" role="alert"></small></div>
+    <button class="dugme" type="submit">Rezervasyonu tamamla</button>
+    <p id="sonuc" class="basari" role="status"></p>
+  </form>
+  <aside class="tabela">
+    <h2>Fiyat özeti</h2>
+    <div class="alan"><label for="para">Para birimi</label><select id="para"><option value="TRY">TL</option><option value="EUR">Euro</option><option value="USD">Dolar</option></select></div>
+    <p id="kurUyari" class="hata" role="alert"></p>
+    <div id="ozet" aria-live="polite"></div>
+  </aside>
+</div>
+<section><h2>Rezervasyonların</h2><ul id="kayitlar" class="kayit-liste"></ul></section></main>
+<footer class="alt">
+  <div class="kap"><p>Rota Araç Kiralama, İstanbul. Firma ve iletişim bilgileri kurgusaldır. Araç çizimleri bu proje için SVG olarak çizilmiştir.</p></div>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/rezervasyon.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>İletişim | Rota Araç Kiralama</title>
+  <meta name="description" content="Bize yaz, ofis bilgileri ve sık sorulan sorular.">
+  <link rel="icon" href="images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="ust">
+  <div class="kap ust-ic">
+    <a class="logo" href="index.html"><img src="images/logo.svg" alt="" width="32" height="32">Rota</a>
+    <nav id="menu" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="araclar.html">Araçlar</a>
+      <a href="rezervasyon.html">Rezervasyon</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+    <button id="temaDugme" class="ikon" aria-label="Karanlık modu aç veya kapat">◐</button>
+    <button id="menuDugme" class="ikon" aria-label="Menüyü aç" aria-expanded="false">☰</button>
+  </div>
+</header>
+<main class="kap">
+<h1>İletişim</h1>
+<div class="rez">
+  <form id="iletisimForm" novalidate>
+    <div class="alan"><label for="ad">Ad soyad</label><input id="ad" name="ad" type="text" ><small class="hata" id="hata-ad" role="alert"></small></div>
+    <div class="alan"><label for="eposta">E-posta</label><input id="eposta" name="eposta" type="email" ><small class="hata" id="hata-eposta" role="alert"></small></div>
+    <div class="alan"><label for="konu">Konu</label><select id="konu" name="konu"><option value="">Konu seç</option><option>Rezervasyon</option><option>Fiyat bilgisi</option><option>Şikayet ve öneri</option></select><small class="hata" id="hata-konu" role="alert"></small></div>
+    <div class="alan"><label for="mesaj">Mesajın</label><textarea id="mesaj" name="mesaj" rows="5"></textarea><small class="hata" id="hata-mesaj" role="alert"></small></div>
+    <button class="dugme" type="submit">Mesajı gönder</button>
+    <p id="sonuc" class="basari" role="status"></p>
+  </form>
+  <aside class="tabela">
+    <h2>Ofisimiz</h2>
+    <p>Örnek Mah. Rota Sok. No:1, Şişli / İstanbul</p>
+    <p>Telefon: 0212 000 00 00</p>
+    <p>E-posta: info@rota-ornek.com</p>
+    <p>Her gün 08.00 - 22.00</p>
+  </aside>
+</div>
+<section><h2>Sık sorulan sorular</h2><div id="sssListe"></div></section></main>
+<footer class="alt">
+  <div class="kap"><p>Rota Araç Kiralama, İstanbul. Firma ve iletişim bilgileri kurgusaldır. Araç çizimleri bu proje için SVG olarak çizilmiştir.</p></div>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/iletisim.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Araçlar | Rota Araç Kiralama</title>
+  <meta name="description" content="Araçları ara, filtrele, fiyata göre sırala.">
+  <link rel="icon" href="images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="ust">
+  <div class="kap ust-ic">
+    <a class="logo" href="index.html"><img src="images/logo.svg" alt="" width="32" height="32">Rota</a>
+    <nav id="menu" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="araclar.html">Araçlar</a>
+      <a href="rezervasyon.html">Rezervasyon</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+    <button id="temaDugme" class="ikon" aria-label="Karanlık modu aç veya kapat">◐</button>
+    <button id="menuDugme" class="ikon" aria-label="Menüyü aç" aria-expanded="false">☰</button>
+  </div>
+</header>
+<main class="kap">
+<h1>Araçlar</h1>
+<form class="araclar-bar" onsubmit="return false" aria-label="Araç filtreleri">
+  <div class="alan"><label for="arama">Araç ara</label><input id="arama" type="search" placeholder="Örneğin Clio"></div>
+  <div class="alan"><label for="kategori">Kategori</label><select id="kategori"><option>Tümü</option><option>Ekonomi</option><option>Konfor</option><option>SUV</option><option>Minivan</option></select></div>
+  <div class="alan"><label for="sirala">Sırala</label><select id="sirala"><option value="varsayilan">Varsayılan</option><option value="artan">Fiyat: düşükten yükseğe</option><option value="azalan">Fiyat: yüksekten düşüğe</option></select></div>
+  <div class="alan"><label for="para">Para birimi</label><select id="para"><option value="TRY">TL</option><option value="EUR">Euro</option><option value="USD">Dolar</option></select></div>
+  <label class="onay"><input type="checkbox" id="favSecim"> Sadece favorilerim</label>
+</form>
+<p id="kurUyari" class="hata" role="alert"></p>
+<p id="sayac" class="soluk" aria-live="polite"></p>
+<div class="izgara" id="liste"></div></main>
+<footer class="alt">
+  <div class="kap"><p>Rota Araç Kiralama, İstanbul. Firma ve iletişim bilgileri kurgusaldır. Araç çizimleri bu proje için SVG olarak çizilmiştir.</p></div>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/araclar.js"></script>
+</body>
+</html>

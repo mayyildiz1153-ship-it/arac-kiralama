@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ana sayfa | Rota Araç Kiralama</title>
+  <meta name="description" content="İstanbul'da kısa süreli araç kiralama, fiyatı hemen gör.">
+  <link rel="icon" href="images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="ust">
+  <div class="kap ust-ic">
+    <a class="logo" href="index.html"><img src="images/logo.svg" alt="" width="32" height="32">Rota</a>
+    <nav id="menu" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="araclar.html">Araçlar</a>
+      <a href="rezervasyon.html">Rezervasyon</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+    <button id="temaDugme" class="ikon" aria-label="Karanlık modu aç veya kapat">◐</button>
+    <button id="menuDugme" class="ikon" aria-label="Menüyü aç" aria-expanded="false">☰</button>
+  </div>
+</header>
+<main class="kap">
+<section class="hero">
+  <div>
+    <h1>İstanbul'da aracını seç, ödeyeceğin tutarı hemen gör.</h1>
+    <p>Havalimanından teslim, hafta sonu kiralama ve ek hizmetler. Fiyatın her adımda açık, sürpriz ücret yok.</p>
+    <a class="dugme" href="araclar.html">Araçlara bak</a>
+  </div>
+  <div class="tabela" aria-labelledby="hesapBaslik">
+    <h2 id="hesapBaslik">Hızlı fiyat hesapla</h2>
+    <div class="alan"><label for="hAarac">Araç</label><select id="hAarac"></select></div>
+    <div class="alan"><label for="hGun">Kaç gün?</label><input id="hGun" type="number" value="3" min="1" max="60"><small class="hata" id="hata-hGun" role="alert"></small></div>
+    <p class="plaka" aria-live="polite">Toplam <strong id="hSonuc">—</strong></p>
+    <a class="dugme sari" id="hLink" href="rezervasyon.html">Bu aracı kirala</a>
+  </div>
+</section>
+<section>
+  <h2>Öne çıkan araçlar</h2>
+  <div class="izgara" id="oneCikanlar"></div>
+</section>
+<section class="iki">
+  <article><h2>Fiyat baştan belli</h2><p>Seçtiğin gün sayısı ve ek hizmetler toplam tutara anında yansır. Euro ve Dolar karşılığını da görebilirsin.</p></article>
+  <article><h2>Rezervasyonun tarayıcında kalır</h2><p>Favori araçların ve rezervasyonların sayfayı yenilesen de silinmez.</p></article>
+</section></main>
+<footer class="alt">
+  <div class="kap"><p>Rota Araç Kiralama, İstanbul. Firma ve iletişim bilgileri kurgusaldır. Araç çizimleri bu proje için SVG olarak çizilmiştir.</p></div>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/index.js"></script>
+</body>
+</html>
